@@ -4,16 +4,16 @@
 README'ye Notlar tablosunu eklerken.
 
 ## Ne öğrendim?
-Markdown'da tablo yazarken sütunları | işaretiyle ayırıyoruz. Başlık satırının altına |---|---| yazmak gerekiyor, yoksa tablo görünmüyor.
+Markdown'da tablo yazarken sütunları `|` işaretiyle ayırıyoruz. Başlık satırının altına `|---|---|` yazmak gerekiyor, yoksa tablo görünmüyor.
 
 ## Örnek
 ```
 ## Örnek
 ```
-| Meyve | Renk |
+| Gün | Yapılacak iş |
 |---|---|
-| Elma | Kırmızı |
-| Muz | Sarı |
+| Pazartesi | Ödev yap |
+| Salı | Kitap oku |
 ```
 
 ## Kaynak
