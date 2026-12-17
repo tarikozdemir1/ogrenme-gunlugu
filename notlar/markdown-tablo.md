@@ -8,13 +8,10 @@ Markdown'da tablo yazarken sütunları `|` işaretiyle ayırıyoruz. Başlık sa
 
 ## Örnek
 ```
-## Örnek
-```
 | Gün | Yapılacak iş |
 |---|---|
 | Pazartesi | Ödev yap |
 | Salı | Kitap oku |
 ```
-
 ## Kaynak
 [Organizing information with tables](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables)
